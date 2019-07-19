@@ -1,9 +1,13 @@
 //accepted with 92 ms 0 kb
 
 #include <iostream>
+
 #include<vector>
+
 #include<bits/stdc++.h>
+
 using namespace std;
+
 
 int main()
 {
